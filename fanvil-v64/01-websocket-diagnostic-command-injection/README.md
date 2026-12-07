@@ -229,4 +229,4 @@ credentials or user interaction are required.
 
 - Reported to the vendor through the coordinated disclosure process; CVE ID requested
   (CVE-TBD).
-- This document is not public yet; the advisory URL is a placeholder until publication.
+- This directory is the public advisory.
