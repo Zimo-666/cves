@@ -23,6 +23,8 @@ before publication.
 | [upnp-gena-cgi-command-injection](trendnet-tew-751dr/01-upnp-gena-cgi-command-injection) | TRENDnet TEW-751DR 1.03B03 | OS Command Injection (CWE-78) | 8.8 | none |
 | [landap-auth-base64-stack-overflow](trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow) | TRENDnet TV-IP751WIC 1.03.03 | Stack Buffer Overflow (CWE-121) | 8.8 | none |
 | [landap-change-idpassword-command-injection](d-link-dcs-933l/01-landap-change-idpassword-command-injection) | D-Link DCS-933L v1.14.11 | OS Command Injection (CWE-78) | 8.8 | none (factory default) |
+| [samba-filecode-netctrl-stack-overflow](tenda-ac15/01-samba-filecode-netctrl-stack-overflow) | Tenda AC15 V15.03.05.20 | Stack Buffer Overflow (CWE-787) | 4.5 | admin (empty factory default) |
+| [factory-base-credential](tenda-ac15/02-factory-base-credential) | Tenda AC15 V15.03.05.20 | Default Credentials (CWE-1393) | 8.8 | none (factory pair) |
 | [mqtt-updatefirmwareurl-command-injection](echarge-salia-plcc/01-mqtt-updatefirmwareurl-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none |
 | [getweballlink-command-injection](icpdas-ua-5200/01-getweballlink-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none |
 | [lan-ipv4-static-command-injection](icpdas-ua-2200/01-lan-ipv4-static-command-injection) | ICP DAS UA-2200 1.5.6.5 | OS Command Injection (CWE-78) | 8.8 | none |
