@@ -177,5 +177,5 @@ owner's network.
 
 ### Disclosure Status
 
-Vendor notification and CVE assignment are pending. No public advisory exists; the
-Advisory URL is a placeholder. This document is a coordinated-disclosure draft.
+Vendor notification was completed through the coordinated disclosure process; the CVE
+identifier is still to be assigned (`CVE-TBD`). This directory is the public advisory.
