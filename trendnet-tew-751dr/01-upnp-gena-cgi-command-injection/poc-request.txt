@@ -1,0 +1,5 @@
+SUBSCRIBE /gena.cgi?service=IDA;id>/tmp/GENA_ID_OUT; HTTP/1.1
+Host: {{target}}:49152
+NT: upnp:event
+CALLBACK: <http://<callback-host>:8080/x>
+TIMEOUT: Second-600
