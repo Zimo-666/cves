@@ -17,6 +17,11 @@ before publication.
 | [gps-cgi-query-string-overflow](blackvue-k970x-plus/01-gps-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none |
 | [log-cgi-query-string-overflow](blackvue-k970x-plus/02-log-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none |
 | [upload-cgi-config-command-injection](blackvue-dr590x/01-upload-cgi-config-command-injection) | BlackVue DR590X-2CH v1.010 | OS Command Injection (CWE-78) | 8.8 | none |
+| [landap-change-idpassword-command-injection](d-link-dcs-933l/01-landap-change-idpassword-command-injection) | D-Link DCS-933L v1.14.11 | OS Command Injection (CWE-78) | 8.8 | none (factory default) |
+| [mqtt-updatefirmwareurl-command-injection](echarge-salia-plcc/01-mqtt-updatefirmwareurl-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none |
+| [getweballlink-command-injection](icpdas-ua-5200/01-getweballlink-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none |
+| [lan-ipv4-static-command-injection](icpdas-ua-2200/01-lan-ipv4-static-command-injection) | ICP DAS UA-2200 1.5.6.5 | OS Command Injection (CWE-78) | 8.8 | none |
+| [hardcoded-maker-account](trendnet-tv-ip121w/01-hardcoded-maker-account) | TRENDnet TV-IP121W 1.1.1 Build 36 | Hardcoded Credentials (CWE-798) | 9.8 | none |
 
 Advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)
