@@ -17,6 +17,11 @@ before publication.
 | [gps-cgi-query-string-overflow](blackvue-k970x-plus/01-gps-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none |
 | [log-cgi-query-string-overflow](blackvue-k970x-plus/02-log-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none |
 | [upload-cgi-config-command-injection](blackvue-dr590x/01-upload-cgi-config-command-injection) | BlackVue DR590X-2CH v1.010 | OS Command Injection (CWE-78) | 8.8 | none |
+| [shell-cgi-eval-command-injection](d-link-dcs-1100/01-shell-cgi-eval-command-injection) | D-Link DCS-1100 1.08.8707 | OS Command Injection (CWE-78) | 8.8 | low-priv account (empty default password) |
+| [dhcpv6-aftr-name-command-injection](d-link-dir-868l/01-dhcpv6-aftr-name-command-injection) | D-Link DIR-868L RevB 2.05B02 | OS Command Injection (CWE-78) | 8.8 | none (DHCPv6 path) |
+| [apcp-authentication-bypass](efm-iptime-t5004/01-apcp-authentication-bypass) | EFM ipTIME T5004 14.16.6 | Authentication Bypass (CWE-288) | 8.8 | none |
+| [upnp-gena-cgi-command-injection](trendnet-tew-751dr/01-upnp-gena-cgi-command-injection) | TRENDnet TEW-751DR 1.03B03 | OS Command Injection (CWE-78) | 8.8 | none |
+| [landap-auth-base64-stack-overflow](trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow) | TRENDnet TV-IP751WIC 1.03.03 | Stack Buffer Overflow (CWE-121) | 8.8 | none |
 | [landap-change-idpassword-command-injection](d-link-dcs-933l/01-landap-change-idpassword-command-injection) | D-Link DCS-933L v1.14.11 | OS Command Injection (CWE-78) | 8.8 | none (factory default) |
 | [mqtt-updatefirmwareurl-command-injection](echarge-salia-plcc/01-mqtt-updatefirmwareurl-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none |
 | [getweballlink-command-injection](icpdas-ua-5200/01-getweballlink-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none |
