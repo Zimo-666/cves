@@ -159,5 +159,5 @@ successful exploitation would give root-level code execution on the dashcam.
 
 ### Disclosure Status
 
-Unpublished. Prepared for coordinated disclosure through the team CVE library;
-no public advisory and no CVE assignment yet (`CVE-TBD`).
+Reported to the vendor through the coordinated disclosure process; CVE ID requested
+(`CVE-TBD`). This directory is the public advisory.
