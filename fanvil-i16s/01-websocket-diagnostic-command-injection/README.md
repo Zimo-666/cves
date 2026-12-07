@@ -234,6 +234,6 @@ vector becomes `AV:N` (9.8).
 
 ## Disclosure Status
 
-- Vendor notification: not yet performed.
+- Vendor notification: completed through the coordinated disclosure process.
 - CVE: not assigned; `CVE-TBD`.
-- The material is stored in a private repository; no public disclosure has been made.
+- This directory is the public advisory.
