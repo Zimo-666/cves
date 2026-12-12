@@ -29,6 +29,11 @@ before publication.
 | [getweballlink-command-injection](icpdas-ua-5200/01-getweballlink-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [lan-ipv4-static-command-injection](icpdas-ua-2200/01-lan-ipv4-static-command-injection) | ICP DAS UA-2200 1.5.6.5 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [hardcoded-maker-account](trendnet-tv-ip121w/01-hardcoded-maker-account) | TRENDnet TV-IP121W 1.1.1 Build 36 | Hardcoded Credentials (CWE-798) | 9.8 | none | pending |
+| [downloadconfigurationset-configname-command-injection](omron-setnetgo/02-downloadconfigurationset-configname-command-injection) | OMRON SetNetGo 8.6.5 | OS Command Injection (CWE-78) | 8.8 | none on the maintenance interface (credentials on the management interface) | pending |
+| [updateserialports-tcpport-command-injection](omron-setnetgo/04-updateserialports-tcpport-command-injection) | OMRON SetNetGo 8.6.5 | OS Command Injection (CWE-78) | 8.8 | web admin credentials (none on the maintenance interface) | pending |
+| [firmware-update-signature-bypass](irobot-create3/01-firmware-update-signature-bypass) | iRobot Create 3 H.1.1 / I.0.0.FastDDS | Firmware Signature Verification Bypass (CWE-347) | 8.8 | none | pending |
+| [webserver-missing-authentication](irobot-create3/02-webserver-missing-authentication) | iRobot Create 3 H.1.1 / I.0.0.FastDDS | Missing Authentication for Critical Function (CWE-306) | 8.8 | none | pending |
+| [webrtc-signalling-missing-authentication](pollen-reachy-mini/01-webrtc-signalling-missing-authentication) | Pollen Robotics Reachy Mini 1.15.1 | Missing Authentication for Critical Function (CWE-306) | 8.8 | none | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)
