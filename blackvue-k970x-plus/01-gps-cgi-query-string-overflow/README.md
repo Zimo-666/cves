@@ -1,4 +1,4 @@
-# [CVE-TBD] BlackVue K970X Plus 1.003 Stack-based Buffer Overflow (CWE-121)
+# [CVE-2026-150458] BlackVue K970X Plus 1.003 Stack-based Buffer Overflow (CWE-121)
 
 ## VulDB Submission Fields
 
@@ -159,5 +159,5 @@ successful exploitation would give root-level code execution on the dashcam.
 
 ### Disclosure Status
 
-Reported to the vendor through the coordinated disclosure process; CVE ID requested
-(`CVE-TBD`). This directory is the public advisory.
+Reported to the vendor through the coordinated disclosure process. The vulnerability is
+tracked as CVE-2026-150458 (VDB-456781). This directory is the public advisory.
