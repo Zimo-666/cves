@@ -1,4 +1,4 @@
-# [CVE-TBD] BlackVue DR590X-2CH 1.010 OS Command Injection (CWE-78)
+# [CVE-2026-150457] BlackVue DR590X-2CH 1.010 OS Command Injection (CWE-78)
 
 ## VulDB Submission Fields
 
@@ -177,5 +177,5 @@ owner's network.
 
 ### Disclosure Status
 
-Vendor notification was completed through the coordinated disclosure process; the CVE
-identifier is still to be assigned (`CVE-TBD`). This directory is the public advisory.
+Vendor notification was completed through the coordinated disclosure process. The
+vulnerability is tracked as CVE-2026-150457 (VDB-456780). This directory is the public advisory.
