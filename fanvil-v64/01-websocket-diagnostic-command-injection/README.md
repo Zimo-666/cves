@@ -1,4 +1,4 @@
-# [CVE-TBD] Fanvil V64 2.12.17.7 Unauthenticated OS Command Injection (CWE-78)
+# [CVE-2026-151105] Fanvil V64 2.12.17.7 Unauthenticated OS Command Injection (CWE-78)
 
 ## VulDB Submission Fields
 
@@ -17,7 +17,7 @@ An OS command injection vulnerability was discovered in Fanvil V64 firmware v2.1
 
 ## Technical Disclosure
 
-# CVE-TBD: Unauthenticated command injection in the Fanvil V64 diagnostic WebSocket endpoints (/Ping and /Traceroute)
+# CVE-2026-151105: Unauthenticated command injection in the Fanvil V64 diagnostic WebSocket endpoints (/Ping and /Traceroute)
 
 ## Summary
 
@@ -227,6 +227,6 @@ credentials or user interaction are required.
 
 ## Disclosure Status
 
-- Reported to the vendor through the coordinated disclosure process; CVE ID requested
-  (CVE-TBD).
+- Reported to the vendor through the coordinated disclosure process. The vulnerability is
+  tracked as CVE-2026-151105 (VDB-457252).
 - This directory is the public advisory.
