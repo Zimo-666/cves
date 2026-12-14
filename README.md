@@ -34,6 +34,11 @@ before publication.
 | [firmware-update-signature-bypass](irobot-create3/01-firmware-update-signature-bypass) | iRobot Create 3 H.1.1 / I.0.0.FastDDS | Firmware Signature Verification Bypass (CWE-347) | 8.8 | none | pending |
 | [webserver-missing-authentication](irobot-create3/02-webserver-missing-authentication) | iRobot Create 3 H.1.1 / I.0.0.FastDDS | Missing Authentication for Critical Function (CWE-306) | 8.8 | none | pending |
 | [webrtc-signalling-missing-authentication](pollen-reachy-mini/01-webrtc-signalling-missing-authentication) | Pollen Robotics Reachy Mini 1.15.1 | Missing Authentication for Critical Function (CWE-306) | 8.8 | none | pending |
+| [static-root-credential-telnet](blackvue-dr590x/02-static-root-credential-telnet) | BlackVue DR590X-2CH v1.010 | Hard-coded Credentials (CWE-798) | 8.8 | none (static root password) | pending |
+| [vod-cgi-path-overflow](blackvue-k970x-plus/03-vod-cgi-path-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
+| [dmc-fota-command-overflow](blackvue-k970x-plus/04-dmc-fota-command-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
+| [session-exception-path-auth-bypass](linksys-e5600/01-session-exception-path-auth-bypass) | Linksys E5600 v1.1.0.26 | Improper Authentication (CWE-287) | 8.8 | none | pending |
+| [remoteini-import-command-injection](echarge-salia-plcc/02-remoteini-import-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)
