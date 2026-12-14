@@ -12,10 +12,10 @@ before publication.
 
 | Advisory | Product | Type | CVSS 3.1 | Auth | CVE |
 |---|---|---|---|---|---|
-| [websocket-diagnostic-command-injection](fanvil-v64/01-websocket-diagnostic-command-injection) | Fanvil V64 v2.12.17.7 | OS Command Injection (CWE-78) | 8.8 | none | pending |
-| [websocket-diagnostic-command-injection](fanvil-i16s/01-websocket-diagnostic-command-injection) | Fanvil i16S V0.2.2-2.12.19 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [websocket-diagnostic-command-injection](fanvil-v64/01-websocket-diagnostic-command-injection) | Fanvil V64 v2.12.17.7 | OS Command Injection (CWE-78) | 8.8 | none | [CVE-2026-151105](https://vuldb.com/vuln/457252) |
+| [websocket-diagnostic-command-injection](fanvil-i16s/01-websocket-diagnostic-command-injection) | Fanvil i16S V0.2.2-2.12.19 | OS Command Injection (CWE-78) | 8.8 | none | [CVE-2026-151104](https://vuldb.com/vuln/457251) |
 | [gps-cgi-query-string-overflow](blackvue-k970x-plus/01-gps-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | [CVE-2026-150458](https://vuldb.com/vuln/456781) |
-| [log-cgi-query-string-overflow](blackvue-k970x-plus/02-log-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
+| [log-cgi-query-string-overflow](blackvue-k970x-plus/02-log-cgi-query-string-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | [CVE-2026-151106](https://vuldb.com/vuln/457253) |
 | [upload-cgi-config-command-injection](blackvue-dr590x/01-upload-cgi-config-command-injection) | BlackVue DR590X-2CH v1.010 | OS Command Injection (CWE-78) | 8.8 | none | [CVE-2026-150457](https://vuldb.com/vuln/456780) |
 | [shell-cgi-eval-command-injection](d-link-dcs-1100/01-shell-cgi-eval-command-injection) | D-Link DCS-1100 1.08.8707 | OS Command Injection (CWE-78) | 8.8 | low-priv account (empty default password) | pending |
 | [dhcpv6-aftr-name-command-injection](d-link-dir-868l/01-dhcpv6-aftr-name-command-injection) | D-Link DIR-868L RevB 2.05B02 | OS Command Injection (CWE-78) | 8.8 | none (DHCPv6 path) | pending |
