@@ -1,4 +1,4 @@
-# [CVE-TBD] Fanvil i16S V0.2.2-2.12.19 Unauthenticated OS Command Injection (CWE-78)
+# [CVE-2026-151104] Fanvil i16S V0.2.2-2.12.19 Unauthenticated OS Command Injection (CWE-78)
 
 ## VulDB Submission Fields
 
@@ -17,7 +17,7 @@ An OS command injection vulnerability was discovered in Fanvil i16S firmware V0.
 
 ## Technical Disclosure
 
-# CVE-TBD: Unauthenticated command injection in the Fanvil i16S diagnostic WebSocket endpoints (/Ping and /Traceroute)
+# CVE-2026-151104: Unauthenticated command injection in the Fanvil i16S diagnostic WebSocket endpoints (/Ping and /Traceroute)
 
 ## Summary
 
@@ -235,5 +235,5 @@ vector becomes `AV:N` (9.8).
 ## Disclosure Status
 
 - Vendor notification: completed through the coordinated disclosure process.
-- CVE: not assigned; `CVE-TBD`.
+- CVE: assigned as CVE-2026-151104 (VDB-457251).
 - This directory is the public advisory.
