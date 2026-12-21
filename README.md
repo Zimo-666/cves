@@ -48,6 +48,7 @@ before publication.
 | [hardcoded-root-credentials](luwudynamics-luwuos/02-hardcoded-root-credentials) | LuwuDynamics XGO LuwuOS 2.1.3 | Hard-coded Credentials (CWE-798) | 8.8 | none | pending |
 | [motions-upload-filename-command-injection](ubtech-yanshee/01-motions-upload-filename-command-injection) | UBTECH Yanshee v2.9.0.53 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [userprogramserver-tcp-command-injection](ufactory-xarm-controller/01-userprogramserver-tcp-command-injection) | UFACTORY xArm Controller 2.8.2 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [bootloader-tftp-data-overflow](clearpath-core-mcu/01-bootloader-tftp-data-overflow) | Clearpath Robotics Core MCU 3.0.5 | Out-of-bounds Write (CWE-787) | 8.1 | none | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)
