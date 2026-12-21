@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DCS-933L v1.14.11 OS Command Injection in the LANDAP discovery daemon `lanconfig`
+# [CVE-2026-156354] D-Link DCS-933L v1.14.11 OS Command Injection in the LANDAP discovery daemon `lanconfig`
 
 ## VulDB Submission Fields
 
@@ -272,4 +272,4 @@ system.
 
 - Discovered and verified: 2026-11 (re-hosted firmware, dynamic PoC).
 - Reported to the vendor through the coordinated disclosure process; product is EOL (no vendor patch expected).
-- CVE identifier requested (CVE-TBD).
+- CVE-2026-156354 assigned (VDB-462212).
