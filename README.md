@@ -39,6 +39,11 @@ before publication.
 | [dmc-fota-command-overflow](blackvue-k970x-plus/04-dmc-fota-command-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
 | [session-exception-path-auth-bypass](linksys-e5600/01-session-exception-path-auth-bypass) | Linksys E5600 v1.1.0.26 | Improper Authentication (CWE-287) | 8.8 | none | pending |
 | [remoteini-import-command-injection](echarge-salia-plcc/02-remoteini-import-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none | pending |
+| [showsdfilepath-command-injection](icpdas-ua-5200/02-showsdfilepath-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [mqttconnectiontest-command-injection](icpdas-ua-5200/03-mqttconnectiontest-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [downloadprojectfile-command-injection](icpdas-ua-5200/04-downloadprojectfile-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [setipv6setting-command-injection](icpdas-ua-5200/05-setipv6setting-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [mqtt-broker-certificate-command-injection](icpdas-ua-5200/06-mqtt-broker-certificate-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)

