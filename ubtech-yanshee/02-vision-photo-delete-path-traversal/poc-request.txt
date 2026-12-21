@@ -1,0 +1,6 @@
+DELETE /v1/visions/photos HTTP/1.1
+Host: <host>:9090
+Content-Type: application/json
+Content-Length: 38
+
+{"name":"../../tmp/yanshee_f2_canary"}

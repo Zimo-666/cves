@@ -54,6 +54,11 @@ before publication.
 | [landap-default-credential-network-reconfig](trendnet-tv-ip121w/02-landap-default-credential-network-reconfig) | TRENDnet TV-IP121W 1.1.1 Build 36 | Use of Default Password (CWE-1393) | 8.3 | none (factory default) | pending |
 | [project-import-code-injection](icpdas-ua-2200/02-project-import-code-injection) | ICP DAS UA-2200 1.5.6.5 | Code Injection (CWE-94) | 8.8 | none | pending |
 | [default-telnet-credentials](flyingvoice-fwr7302/01-default-telnet-credentials) | Flyingvoice FWR7302 V3.20 | Insecure Default Configuration (CWE-1188) | 8.8 | none (factory default admin/admin) | pending |
+| [vision-photo-delete-path-traversal](ubtech-yanshee/02-vision-photo-delete-path-traversal) | UBTECH Yanshee v2.9.0.53 | Path Traversal (CWE-22) | 8.1 | none | pending |
+| [media-upload-arbitrary-file-write](ubtech-yanshee/03-media-upload-arbitrary-file-write) | UBTECH Yanshee v2.9.0.53 | Path Traversal (CWE-22) | 6.5 | none | pending |
+| [music-playback-command-injection](ubtech-yanshee/04-music-playback-command-injection) | UBTECH Yanshee v2.9.0.53 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [loadidenserver-stack-buffer-overflow](ufactory-xarm-controller/02-loadidenserver-stack-buffer-overflow) | UFACTORY xArm Controller 2.8.2 | Stack-based Buffer Overflow (CWE-121) | 7.5 | none | pending |
+| [ssh-default-credentials](d-robotics-rdk-s600/01-ssh-default-credentials) | D-Robotics RDK S600 V5.1.1 | Use of Default Credentials (CWE-1392) | 8.8 | none (factory default root/root) | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)

