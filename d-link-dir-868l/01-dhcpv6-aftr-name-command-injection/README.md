@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DIR-868L RevB 2.05B02 OS Command Injection (CWE-78)
+# [CVE-2026-156590] D-Link DIR-868L RevB 2.05B02 OS Command Injection (CWE-78)
 
 ## VulDB Submission Fields
 
@@ -17,7 +17,7 @@ A command injection vulnerability was discovered in D-Link DIR-868L (RevB/B1) fi
 
 ## Technical Disclosure
 
-# CVE-TBD: D-Link DIR-868L DHCPv6 AFTR-Name (DS-Lite) OS Command Injection
+# CVE-2026-156590: D-Link DIR-868L DHCPv6 AFTR-Name (DS-Lite) OS Command Injection
 
 ## Summary
 
@@ -249,7 +249,7 @@ CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (8.8)
 
 ## Discovery
 
-Reported to the vendor through the coordinated disclosure process; CVE ID requested (CVE-TBD).
+Reported to the vendor through the coordinated disclosure process. The vulnerability is tracked as CVE-2026-156590 (VDB-462552).
 
 ## Prior art / novelty discussion
 

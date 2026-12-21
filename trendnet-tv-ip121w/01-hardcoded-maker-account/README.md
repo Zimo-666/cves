@@ -1,4 +1,4 @@
-# [CVE-TBD] TRENDnet TV-IP121W 1.1.1.36 Hardcoded Maker Backdoor Account
+# [CVE-2026-156587] TRENDnet TV-IP121W 1.1.1.36 Hardcoded Maker Backdoor Account
 
 ## VulDB Submission Fields
 
@@ -117,3 +117,4 @@ required, bind it to a per-device random secret set during production and allow 
 
 - Discovered and verified 2026-11-12..14 in an authorized research environment.
 - Reported to the vendor through the coordinated disclosure process; product is EOL.
+- CVE-2026-156587 assigned (VDB-462549).

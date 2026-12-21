@@ -1,4 +1,4 @@
-# [CVE-TBD] D-Link DCS-1100 1.08.8707 OS Command Injection
+# [CVE-2026-156591] D-Link DCS-1100 1.08.8707 OS Command Injection
 
 ## VulDB Submission Fields
 
@@ -177,5 +177,5 @@ assessed as a new, independent vulnerability, separate from the stack overflow i
 
 ### Disclosure Status
 
-Reported to the vendor through the coordinated disclosure process; CVE ID requested
-(CVE-TBD). This directory is the public advisory.
+Reported to the vendor through the coordinated disclosure process. The vulnerability is
+tracked as CVE-2026-156591 (VDB-462553). This directory is the public advisory.

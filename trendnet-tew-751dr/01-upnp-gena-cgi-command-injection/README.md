@@ -1,4 +1,4 @@
-# [CVE-TBD] TRENDnet TEW-751DR 1.03B03 OS Command Injection (CWE-78)
+# [CVE-2026-156588] TRENDnet TEW-751DR 1.03B03 OS Command Injection (CWE-78)
 
 ## VulDB Submission Fields
 
@@ -17,7 +17,7 @@ A command injection vulnerability was discovered in TRENDnet TEW-751DR firmware 
 
 ## Technical Disclosure
 
-# CVE-TBD: Unauthenticated OS Command Injection in UPnP GENA `gena.cgi` (`service` parameter) on TRENDnet TEW-751DR
+# CVE-2026-156588: Unauthenticated OS Command Injection in UPnP GENA `gena.cgi` (`service` parameter) on TRENDnet TEW-751DR
 
 ## Summary
 
@@ -111,7 +111,7 @@ Pre-authentication remote code execution as root from the adjacent (LAN) network
 
 ## Discovery
 
-Reported to the vendor through the coordinated disclosure process; the product is end-of-life and TRENDnet declined to test/patch the related CVE-2026-108804, citing the 2011 end-of-life. CVE ID requested (CVE-TBD).
+Reported to the vendor through the coordinated disclosure process; the product is end-of-life and TRENDnet declined to test/patch the related CVE-2026-108804, citing the 2011 end-of-life. The vulnerability is tracked as CVE-2026-156588 (VDB-462550).
 
 ## Proof of Concept
 

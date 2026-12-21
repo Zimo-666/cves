@@ -1,4 +1,4 @@
-# [CVE-TBD] TRENDnet TV-IP751WIC 1.03.03 Stack-Based Buffer Overflow
+# [CVE-2026-156589] TRENDnet TV-IP751WIC 1.03.03 Stack-Based Buffer Overflow
 
 ## VulDB Submission Fields
 
@@ -138,4 +138,5 @@ block UDP port 62976 at the network boundary.
 
 - Discovered and verified on firmware 1.03.03 (final release) in an isolated lab
   environment (firmware rehosting). Vendor notification completed through the
-  coordinated disclosure process; CVE ID requested (`CVE-TBD`).
+  coordinated disclosure process. The vulnerability is tracked as
+  CVE-2026-156589 (VDB-462551).
