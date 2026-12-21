@@ -1,0 +1,8 @@
+GET /portal-api/system/ssh HTTP/1.1
+Host: <host>
+Connection: close
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{"accounts":[{"password":"luwu","user":"root"},{"password":"luwu","user":"luwu"}],"host":"<host>.local","ip":"<ip>","password":"luwu","user":"luwu"}

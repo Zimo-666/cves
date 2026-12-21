@@ -44,6 +44,10 @@ before publication.
 | [downloadprojectfile-command-injection](icpdas-ua-5200/04-downloadprojectfile-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [setipv6setting-command-injection](icpdas-ua-5200/05-setipv6setting-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [mqtt-broker-certificate-command-injection](icpdas-ua-5200/06-mqtt-broker-certificate-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [xgo-blockly-missing-authentication](luwudynamics-luwuos/01-xgo-blockly-missing-authentication) | LuwuDynamics XGO LuwuOS 2.1.3 | Missing Authentication for Critical Function (CWE-306) | 8.8 | none | pending |
+| [hardcoded-root-credentials](luwudynamics-luwuos/02-hardcoded-root-credentials) | LuwuDynamics XGO LuwuOS 2.1.3 | Hard-coded Credentials (CWE-798) | 8.8 | none | pending |
+| [motions-upload-filename-command-injection](ubtech-yanshee/01-motions-upload-filename-command-injection) | UBTECH Yanshee v2.9.0.53 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [userprogramserver-tcp-command-injection](ufactory-xarm-controller/01-userprogramserver-tcp-command-injection) | UFACTORY xArm Controller 2.8.2 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)
