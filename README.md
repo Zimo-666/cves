@@ -22,7 +22,7 @@ before publication.
 | [apcp-authentication-bypass](efm-iptime-t5004/01-apcp-authentication-bypass) | EFM ipTIME T5004 14.16.6 | Authentication Bypass (CWE-288) | 8.8 | none | pending |
 | [upnp-gena-cgi-command-injection](trendnet-tew-751dr/01-upnp-gena-cgi-command-injection) | TRENDnet TEW-751DR 1.03B03 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [landap-auth-base64-stack-overflow](trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow) | TRENDnet TV-IP751WIC 1.03.03 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
-| [landap-change-idpassword-command-injection](d-link-dcs-933l/01-landap-change-idpassword-command-injection) | D-Link DCS-933L v1.14.11 | OS Command Injection (CWE-78) | 8.8 | none (factory default) | pending |
+| [landap-change-idpassword-command-injection](d-link-dcs-933l/01-landap-change-idpassword-command-injection) | D-Link DCS-933L v1.14.11 | OS Command Injection (CWE-78) | 8.8 | none (factory default) | [CVE-2026-156354](https://vuldb.com/vuln/462212) |
 | [samba-filecode-netctrl-stack-overflow](tenda-ac15/01-samba-filecode-netctrl-stack-overflow) | Tenda AC15 V15.03.05.20 | Stack Buffer Overflow (CWE-787) | 4.5 | admin (empty factory default) | pending |
 | [factory-base-credential](tenda-ac15/02-factory-base-credential) | Tenda AC15 V15.03.05.20 | Default Credentials (CWE-1393) | 8.8 | none (factory pair) | pending |
 | [mqtt-updatefirmwareurl-command-injection](echarge-salia-plcc/01-mqtt-updatefirmwareurl-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none | pending |
