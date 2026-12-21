@@ -49,6 +49,11 @@ before publication.
 | [motions-upload-filename-command-injection](ubtech-yanshee/01-motions-upload-filename-command-injection) | UBTECH Yanshee v2.9.0.53 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [userprogramserver-tcp-command-injection](ufactory-xarm-controller/01-userprogramserver-tcp-command-injection) | UFACTORY xArm Controller 2.8.2 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [bootloader-tftp-data-overflow](clearpath-core-mcu/01-bootloader-tftp-data-overflow) | Clearpath Robotics Core MCU 3.0.5 | Out-of-bounds Write (CWE-787) | 8.1 | none | pending |
+| [websocket-diagnostic-command-injection](fanvil-w610w/01-websocket-diagnostic-command-injection) | Fanvil LINKVIL W610W 2.14.0.22 | OS Command Injection (CWE-78) | 8.8 | none | pending |
+| [mqtt-changeuserpass-missing-authentication](echarge-salia-plcc/03-mqtt-changeuserpass-missing-authentication) | eCharge Hardy Barth Salia PLCC 2.3.12 | Missing Authentication for Critical Function (CWE-306) | 9.1 | none | pending |
+| [landap-default-credential-network-reconfig](trendnet-tv-ip121w/02-landap-default-credential-network-reconfig) | TRENDnet TV-IP121W 1.1.1 Build 36 | Use of Default Password (CWE-1393) | 8.3 | none (factory default) | pending |
+| [project-import-code-injection](icpdas-ua-2200/02-project-import-code-injection) | ICP DAS UA-2200 1.5.6.5 | Code Injection (CWE-94) | 8.8 | none | pending |
+| [default-telnet-credentials](flyingvoice-fwr7302/01-default-telnet-credentials) | Flyingvoice FWR7302 V3.20 | Insecure Default Configuration (CWE-1188) | 8.8 | none (factory default admin/admin) | pending |
 
 Some advisories already assigned a CVE live in dedicated repositories:
 - [D-Link-DCS-6501LH-cves](https://github.com/Zimo-666/D-Link-DCS-6501LH-cves) - DCS-6501LH camera (5 advisories)
