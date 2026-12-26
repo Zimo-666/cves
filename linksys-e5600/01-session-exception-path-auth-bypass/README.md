@@ -1,4 +1,4 @@
-# [CVE-TBD] Linksys E5600 1.1.0.26 Improper Authentication (CWE-287)
+# [CVE-2026-160180] Linksys E5600 1.1.0.26 Improper Authentication (CWE-287)
 
 ## VulDB Submission Fields
 
@@ -17,7 +17,7 @@ An improper authentication vulnerability was discovered in Linksys E5600 firmwar
 
 ## Technical Disclosure
 
-# CVE-TBD: Linksys E5600 Unauthenticated Configuration Restore and Download via Session Exception Substring Bypass
+# CVE-2026-160180: Linksys E5600 Unauthenticated Configuration Restore and Download via Session Exception Substring Bypass
 
 ## Summary
 
@@ -184,8 +184,7 @@ the configuration store is both readable and writable, including credentials and
 
 ## Disclosure Status
 
-Reported to the vendor through the coordinated disclosure process; CVE ID requested
-(`CVE-TBD`). This directory is the public advisory.
+The vulnerability is tracked as CVE-2026-160180 (VDB-465495). This directory is the public advisory.
 
 ## Proof of Concept
 
