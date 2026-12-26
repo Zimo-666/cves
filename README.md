@@ -37,7 +37,7 @@ before publication.
 | [static-root-credential-telnet](blackvue-dr590x/02-static-root-credential-telnet) | BlackVue DR590X-2CH v1.010 | Hard-coded Credentials (CWE-798) | 8.8 | none (static root password) | pending |
 | [vod-cgi-path-overflow](blackvue-k970x-plus/03-vod-cgi-path-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
 | [dmc-fota-command-overflow](blackvue-k970x-plus/04-dmc-fota-command-overflow) | BlackVue K970X Plus v1.003 | Stack Buffer Overflow (CWE-121) | 8.8 | none | pending |
-| [session-exception-path-auth-bypass](linksys-e5600/01-session-exception-path-auth-bypass) | Linksys E5600 v1.1.0.26 | Improper Authentication (CWE-287) | 8.8 | none | pending |
+| [session-exception-path-auth-bypass](linksys-e5600/01-session-exception-path-auth-bypass) | Linksys E5600 v1.1.0.26 | Improper Authentication (CWE-287) | 8.8 | none | [CVE-2026-160180](https://vuldb.com/vuln/465495) |
 | [remoteini-import-command-injection](echarge-salia-plcc/02-remoteini-import-command-injection) | eCharge Hardy Barth Salia PLCC 2.3.12 | OS Command Injection (CWE-78) | 9.8 | none | pending |
 | [showsdfilepath-command-injection](icpdas-ua-5200/02-showsdfilepath-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
 | [mqttconnectiontest-command-injection](icpdas-ua-5200/03-mqttconnectiontest-command-injection) | ICP DAS UA-5200 1.4.6.0 | OS Command Injection (CWE-78) | 8.8 | none | pending |
